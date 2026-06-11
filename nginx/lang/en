@@ -1,0 +1,73 @@
+index_title=nginx webserver
+index_version=nginx version $1
+index_defserv=Default Host
+
+index_select=Select Servers
+index_status=Status
+index_name=Server Name
+index_addr=Address
+index_port=Port
+index_root=Document Root
+index_url=URL
+index_view=View
+index_create=Create Virtual Host
+
+opt_select=Select action...
+opt_enable=Enable
+opt_disable=Disable
+opt_delete=Delete
+btn_submit=Update Servers
+btn_create=Create Virtual Host
+
+status_enabled=Enabled
+status_disabled=Disabled
+filter_status=Show status
+filter_all=All
+btn_filter=Filter
+
+create_config_name=Config Name
+create_config=Config
+
+templates_tab=Templates
+template_load=Create from template
+template_load_button=Load Template
+template_select=Template
+template_used=Template
+template_none=No templates have been created yet.
+template_add=Add template
+template_edit=Edit
+template_delete=Delete
+template_name=Template name
+template_file=File
+template_actions=Actions
+template_save=Save Template
+template_title=Virtual host template
+template_header=Edit the template used when creating Nginx virtual hosts.
+template_content=Template content
+template_saved=Template saved.
+template_deleted=Template deleted.
+template_confirm_delete=Delete template $1?
+template_confirm_text=This will permanently remove this template.
+template_delete_button=Delete Template
+
+gl_edit=Edit nginx.conf
+gl_proxy=Edit proxy.conf
+gl_details=View nginx details
+
+manual_title=Edit Config File
+manual_header=Use the text box below to manually edit the nginx config file for $1.
+
+nginx_apply=Apply Changes
+nginx_stop=Stop nginx
+nginx_start=Start nginx
+
+#stop_nginx=nginx stopped manually
+stop_epid=Failed to open PID file
+stop_esig=Failed to send SIGTERM to process $1
+
+#start_nginx=nginx started manually
+start_err=Failed to start nginx
+
+test_err=Couldn't test nginx configuration
+
+msg_reload=Notice: Changes may not apply until NginX is reloaded. <a href="reload.cgi?redir=/nginx/">Apply Changes</a>
