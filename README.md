@@ -13,10 +13,16 @@ This repository starts from the original Nginx Webmin module archive published b
 
 ## Installation
 
-Download the latest Webmin package from the `v0.12` release:
+Download the Webmin package from the `v0.12` tag:
 
 ```text
-https://github.com/djamic/webmin-nginx-module/releases/download/v0.12/webmin-nginx-modern-0.12.wbm.gz
+https://github.com/djamic/webmin-nginx-module/raw/refs/tags/v0.12/dist/webmin-nginx-modern-0.12.wbm.gz
+```
+
+Release page:
+
+```text
+https://github.com/djamic/webmin-nginx-module/releases/tag/v0.12
 ```
 
 ### Install From Webmin
@@ -24,7 +30,7 @@ https://github.com/djamic/webmin-nginx-module/releases/download/v0.12/webmin-ngi
 1. Open Webmin as an administrator.
 2. Go to `Webmin` -> `Webmin Configuration` -> `Webmin Modules`.
 3. Select `From uploaded file`.
-4. Upload `webmin-nginx-modern-0.12.wbm.gz` from the `v0.12` release.
+4. Upload `webmin-nginx-modern-0.12.wbm.gz` from the `v0.12` package.
 5. Click `Install Module`.
 6. Go to `Refresh Modules` if the `NginX webserver` menu item does not appear immediately.
 
@@ -36,7 +42,7 @@ Download and install the release package on the Webmin server:
 
 ```sh
 curl -L -o webmin-nginx-modern-0.12.wbm.gz \
-  https://github.com/djamic/webmin-nginx-module/releases/download/v0.12/webmin-nginx-modern-0.12.wbm.gz
+  https://github.com/djamic/webmin-nginx-module/raw/refs/tags/v0.12/dist/webmin-nginx-modern-0.12.wbm.gz
 
 /usr/share/webmin/install-module.pl webmin-nginx-modern-0.12.wbm.gz
 ```

@@ -16,10 +16,10 @@ This release continues from the original `0.11` Webmin Nginx module and packages
 
 ## Install
 
-Download the package from the `v0.12` release:
+Download the package from the `v0.12` tag:
 
 ```text
-https://github.com/djamic/webmin-nginx-module/releases/download/v0.12/webmin-nginx-modern-0.12.wbm.gz
+https://github.com/djamic/webmin-nginx-module/raw/refs/tags/v0.12/dist/webmin-nginx-modern-0.12.wbm.gz
 ```
 
 Install from Webmin:
@@ -34,7 +34,7 @@ Install from shell:
 
 ```sh
 curl -L -o webmin-nginx-modern-0.12.wbm.gz \
-  https://github.com/djamic/webmin-nginx-module/releases/download/v0.12/webmin-nginx-modern-0.12.wbm.gz
+  https://github.com/djamic/webmin-nginx-module/raw/refs/tags/v0.12/dist/webmin-nginx-modern-0.12.wbm.gz
 
 /usr/share/webmin/install-module.pl webmin-nginx-modern-0.12.wbm.gz
 ```
