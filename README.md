@@ -13,12 +13,18 @@ This repository starts from the original Nginx Webmin module archive published b
 
 ## Installation
 
+Download the latest Webmin package from the `v0.12` release:
+
+```text
+https://github.com/djamic/webmin-nginx-module/releases/download/v0.12/webmin-nginx-modern-0.12.wbm.gz
+```
+
 ### Install From Webmin
 
 1. Open Webmin as an administrator.
 2. Go to `Webmin` -> `Webmin Configuration` -> `Webmin Modules`.
 3. Select `From uploaded file`.
-4. Upload `dist/webmin-nginx-modern-0.12.wbm.gz`.
+4. Upload `webmin-nginx-modern-0.12.wbm.gz` from the `v0.12` release.
 5. Click `Install Module`.
 6. Go to `Refresh Modules` if the `NginX webserver` menu item does not appear immediately.
 
@@ -26,10 +32,13 @@ The module appears under `Servers` as `NginX webserver`.
 
 ### Install From The Server Shell
 
-Copy the package to the Webmin server and run:
+Download and install the release package on the Webmin server:
 
 ```sh
-/usr/share/webmin/install-module.pl dist/webmin-nginx-modern-0.12.wbm.gz
+curl -L -o webmin-nginx-modern-0.12.wbm.gz \
+  https://github.com/djamic/webmin-nginx-module/releases/download/v0.12/webmin-nginx-modern-0.12.wbm.gz
+
+/usr/share/webmin/install-module.pl webmin-nginx-modern-0.12.wbm.gz
 ```
 
 Then refresh Webmin modules from the UI or restart Webmin:
@@ -76,6 +85,21 @@ Current package:
 
 - File: `dist/webmin-nginx-modern-0.12.wbm.gz`
 - SHA-256: `64b9f4e4f684e9ffd43e2d893e476108315c374a3b8b3443477c102dfcdc888a`
+- Release tag: `v0.12`
+
+## Release Notes
+
+### v0.12
+
+This release continues from the original `0.11` Webmin Nginx module and adds:
+
+- Webmin package: `webmin-nginx-modern-0.12.wbm.gz`
+- Enabled, disabled, and all virtual host filtering.
+- Create Virtual Host flow based on reusable templates.
+- Template management UI for adding, editing, and deleting templates.
+- Bundled default templates for static sites, reverse proxy, WebSocket proxy, Django, Laravel, PHP-FPM, Node/Next.js, SSL redirect, and maintenance pages.
+- Safer file handling for virtual host paths, template paths, redirects, and config editing.
+- English UI text and confirmation prompt for template replacement.
 
 ## GitHub
 
